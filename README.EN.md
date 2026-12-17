@@ -1,4 +1,4 @@
-# Far Outpost
+# Menu — Far Outpost
 
 A scout by an old gate, a helicopter above the forest and shafts of sunlight in the storm.
 
